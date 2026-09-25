@@ -469,7 +469,7 @@
   }),
   (*aw.Item)({
     title: (string) (len=8) "ec2 amis",
-    subtitle: (*string)((len=12) "EC2 – AMIs"),
+    subtitle: (*string)((len=17) "🔎 EC2 – AMIs"),
     match: (*string)((len=9) "amis AMIs"),
     uid: (*string)((len=4) "amis"),
     autocomplete: (*string)((len=9) "ec2 amis "),
@@ -505,7 +505,7 @@
   }),
   (*aw.Item)({
     title: (string) (len=11) "ec2 volumes",
-    subtitle: (*string)((len=14) "EC2 – Volume"),
+    subtitle: (*string)((len=19) "🔎 EC2 – Volume"),
     match: (*string)((len=14) "volumes Volume"),
     uid: (*string)((len=7) "volumes"),
     autocomplete: (*string)((len=12) "ec2 volumes "),
@@ -541,7 +541,7 @@
   }),
   (*aw.Item)({
     title: (string) (len=13) "ec2 snapshots",
-    subtitle: (*string)((len=17) "EC2 – Snapshots"),
+    subtitle: (*string)((len=22) "🔎 EC2 – Snapshots"),
     match: (*string)((len=19) "snapshots Snapshots"),
     uid: (*string)((len=9) "snapshots"),
     autocomplete: (*string)((len=14) "ec2 snapshots "),
@@ -721,7 +721,7 @@
   }),
   (*aw.Item)({
     title: (string) (len=12) "ec2 keypairs",
-    subtitle: (*string)((len=17) "EC2 – Key Pairs"),
+    subtitle: (*string)((len=22) "🔎 EC2 – Key Pairs"),
     match: (*string)((len=18) "keypairs Key Pairs"),
     uid: (*string)((len=8) "keypairs"),
     autocomplete: (*string)((len=13) "ec2 keypairs "),
@@ -829,7 +829,7 @@
   }),
   (*aw.Item)({
     title: (string) (len=16) "ec2 targetgroups",
-    subtitle: (*string)((len=21) "EC2 – Target Groups"),
+    subtitle: (*string)((len=26) "🔎 EC2 – Target Groups"),
     match: (*string)((len=26) "targetgroups Target Groups"),
     uid: (*string)((len=12) "targetgroups"),
     autocomplete: (*string)((len=17) "ec2 targetgroups "),
@@ -901,7 +901,7 @@
   }),
   (*aw.Item)({
     title: (string) (len=21) "ec2 autoscalinggroups",
-    subtitle: (*string)((len=27) "EC2 – Auto Scaling Groups"),
+    subtitle: (*string)((len=32) "🔎 EC2 – Auto Scaling Groups"),
     match: (*string)((len=37) "autoscalinggroups Auto Scaling Groups"),
     uid: (*string)((len=17) "autoscalinggroups"),
     autocomplete: (*string)((len=22) "ec2 autoscalinggroups "),

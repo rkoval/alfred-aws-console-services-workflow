@@ -37,7 +37,7 @@
   }),
   (*aw.Item)({
     title: (string) (len=23) "ecr privaterepositories",
-    subtitle: (*string)((len=28) "ECR – Private repositories"),
+    subtitle: (*string)((len=39) "🔎⭐️ ECR – Private repositories"),
     match: (*string)((len=40) "privaterepositories Private repositories"),
     uid: (*string)((len=19) "privaterepositories"),
     autocomplete: (*string)((len=24) "ecr privaterepositories "),

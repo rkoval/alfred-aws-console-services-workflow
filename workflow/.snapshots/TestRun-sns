@@ -181,7 +181,7 @@
   }),
   (*aw.Item)({
     title: (string) (len=14) "secretsmanager",
-    subtitle: (*string)((len=90) "Secrets Manager – Easily rotate, manage, and retrieve secrets throughout their lifecycle"),
+    subtitle: (*string)((len=95) "🗂 Secrets Manager – Easily rotate, manage, and retrieve secrets throughout their lifecycle"),
     match: (*string)((len=30) "secretsmanager Secrets Manager"),
     uid: (*string)((len=14) "secretsmanager"),
     autocomplete: (*string)((len=15) "secretsmanager "),

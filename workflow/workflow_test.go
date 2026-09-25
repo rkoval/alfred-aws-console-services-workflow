@@ -691,6 +691,549 @@ var tcs []testCase = []testCase{
 		query:       "@sso-profile1 elasticbeanstalk applications",
 		fixtureName: "../searchers/elastic_beanstalk_applications_test_us-east-1", // reuse test fixture from this other test
 	},
+	{
+		query:       "dynamodb",
+		fixtureName: "../searchers/dynamodb_tables_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "dynamodb ",
+		fixtureName: "../searchers/dynamodb_tables_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "dynamodb tables",
+		fixtureName: "../searchers/dynamodb_tables_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "dynamodb tables ",
+		fixtureName: "../searchers/dynamodb_tables_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ecr",
+		fixtureName: "../searchers/ecr_repositories_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ecr ",
+		fixtureName: "../searchers/ecr_repositories_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ecr privaterepositories",
+		fixtureName: "../searchers/ecr_repositories_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ecr privaterepositories ",
+		fixtureName: "../searchers/ecr_repositories_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "secretsmanager",
+		fixtureName: "../searchers/secretsmanager_secrets_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "secretsmanager ",
+		fixtureName: "../searchers/secretsmanager_secrets_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "secretsmanager secrets",
+		fixtureName: "../searchers/secretsmanager_secrets_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "secretsmanager secrets ",
+		fixtureName: "../searchers/secretsmanager_secrets_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "sqs",
+		fixtureName: "../searchers/sqs_queues_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "sqs ",
+		fixtureName: "../searchers/sqs_queues_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "sqs queues",
+		fixtureName: "../searchers/sqs_queues_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "sqs queues ",
+		fixtureName: "../searchers/sqs_queues_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "systemsmanager",
+		fixtureName: "../searchers/ssm_parameters_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "systemsmanager ",
+		fixtureName: "../searchers/ssm_parameters_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "systemsmanager parameterstore",
+		fixtureName: "../searchers/ssm_parameters_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "systemsmanager parameterstore ",
+		fixtureName: "../searchers/ssm_parameters_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "eks",
+		fixtureName: "../searchers/eks_clusters_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "eks ",
+		fixtureName: "../searchers/eks_clusters_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "eks clusters",
+		fixtureName: "../searchers/eks_clusters_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "eks clusters ",
+		fixtureName: "../searchers/eks_clusters_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "stepfunctions",
+		fixtureName: "../searchers/step_functions_state_machines_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "stepfunctions ",
+		fixtureName: "../searchers/step_functions_state_machines_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "stepfunctions statemachines",
+		fixtureName: "../searchers/step_functions_state_machines_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "stepfunctions statemachines ",
+		fixtureName: "../searchers/step_functions_state_machines_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ec2",
+		fixtureName: "../searchers/ec2_target_groups_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ec2 ",
+		fixtureName: "../searchers/ec2_target_groups_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ec2 targetgroups",
+		fixtureName: "../searchers/ec2_target_groups_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ec2 targetgroups ",
+		fixtureName: "../searchers/ec2_target_groups_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ec2",
+		fixtureName: "../searchers/ec2_auto_scaling_groups_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ec2 ",
+		fixtureName: "../searchers/ec2_auto_scaling_groups_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ec2 autoscalinggroups",
+		fixtureName: "../searchers/ec2_auto_scaling_groups_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ec2 autoscalinggroups ",
+		fixtureName: "../searchers/ec2_auto_scaling_groups_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ecs taskdefinitions",
+		fixtureName: "../searchers/ecs_task_definitions_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ecs taskdefinitions ",
+		fixtureName: "../searchers/ecs_task_definitions_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "batch",
+		fixtureName: "../searchers/batch_job_queues_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "batch ",
+		fixtureName: "../searchers/batch_job_queues_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "batch jobqueues",
+		fixtureName: "../searchers/batch_job_queues_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "batch jobqueues ",
+		fixtureName: "../searchers/batch_job_queues_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "apprunner",
+		fixtureName: "../searchers/apprunner_services_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "apprunner ",
+		fixtureName: "../searchers/apprunner_services_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "apprunner services",
+		fixtureName: "../searchers/apprunner_services_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "apprunner services ",
+		fixtureName: "../searchers/apprunner_services_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "vpc",
+		fixtureName: "../searchers/vpc_vpcs_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "vpc ",
+		fixtureName: "../searchers/vpc_vpcs_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "vpc vpcs",
+		fixtureName: "../searchers/vpc_vpcs_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "vpc vpcs ",
+		fixtureName: "../searchers/vpc_vpcs_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "vpc",
+		fixtureName: "../searchers/vpc_subnets_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "vpc ",
+		fixtureName: "../searchers/vpc_subnets_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "vpc subnets",
+		fixtureName: "../searchers/vpc_subnets_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "vpc subnets ",
+		fixtureName: "../searchers/vpc_subnets_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ec2 volumes",
+		fixtureName: "../searchers/ec2_volumes_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ec2 volumes ",
+		fixtureName: "../searchers/ec2_volumes_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ec2 snapshots",
+		fixtureName: "../searchers/ec2_snapshots_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ec2 snapshots ",
+		fixtureName: "../searchers/ec2_snapshots_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ec2 amis",
+		fixtureName: "../searchers/ec2_amis_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ec2 amis ",
+		fixtureName: "../searchers/ec2_amis_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ec2 keypairs",
+		fixtureName: "../searchers/ec2_key_pairs_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "ec2 keypairs ",
+		fixtureName: "../searchers/ec2_key_pairs_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "efs",
+		fixtureName: "../searchers/efs_file_systems_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "efs ",
+		fixtureName: "../searchers/efs_file_systems_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "efs filesystems",
+		fixtureName: "../searchers/efs_file_systems_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "efs filesystems ",
+		fixtureName: "../searchers/efs_file_systems_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "iam",
+		fixtureName: "../searchers/iam_roles_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "iam ",
+		fixtureName: "../searchers/iam_roles_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "iam roles",
+		fixtureName: "../searchers/iam_roles_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "iam roles ",
+		fixtureName: "../searchers/iam_roles_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "iam",
+		fixtureName: "../searchers/iam_users_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "iam ",
+		fixtureName: "../searchers/iam_users_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "iam users",
+		fixtureName: "../searchers/iam_users_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "iam users ",
+		fixtureName: "../searchers/iam_users_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "iam",
+		fixtureName: "../searchers/iam_policies_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "iam ",
+		fixtureName: "../searchers/iam_policies_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "iam policies",
+		fixtureName: "../searchers/iam_policies_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "iam policies ",
+		fixtureName: "../searchers/iam_policies_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "iam",
+		fixtureName: "../searchers/iam_groups_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "iam ",
+		fixtureName: "../searchers/iam_groups_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "iam usergroups",
+		fixtureName: "../searchers/iam_groups_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "iam usergroups ",
+		fixtureName: "../searchers/iam_groups_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "kms",
+		fixtureName: "../searchers/kms_keys_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "kms ",
+		fixtureName: "../searchers/kms_keys_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "kms customermanagedkeys",
+		fixtureName: "../searchers/kms_keys_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "kms customermanagedkeys ",
+		fixtureName: "../searchers/kms_keys_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "acm",
+		fixtureName: "../searchers/acm_certificates_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "acm ",
+		fixtureName: "../searchers/acm_certificates_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "acm certificatemanager",
+		fixtureName: "../searchers/acm_certificates_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "acm certificatemanager ",
+		fixtureName: "../searchers/acm_certificates_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "cloudfront",
+		fixtureName: "../searchers/cloudfront_distributions_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "cloudfront ",
+		fixtureName: "../searchers/cloudfront_distributions_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "cloudfront distributions",
+		fixtureName: "../searchers/cloudfront_distributions_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "cloudfront distributions ",
+		fixtureName: "../searchers/cloudfront_distributions_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "apigateway",
+		fixtureName: "../searchers/apigateway_apis_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "apigateway ",
+		fixtureName: "../searchers/apigateway_apis_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "apigateway apis",
+		fixtureName: "../searchers/apigateway_apis_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "apigateway apis ",
+		fixtureName: "../searchers/apigateway_apis_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "eventbridge",
+		fixtureName: "../searchers/eventbridge_rules_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "eventbridge ",
+		fixtureName: "../searchers/eventbridge_rules_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "eventbridge rules",
+		fixtureName: "../searchers/eventbridge_rules_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "eventbridge rules ",
+		fixtureName: "../searchers/eventbridge_rules_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "eventbridge",
+		fixtureName: "../searchers/eventbridge_event_buses_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "eventbridge ",
+		fixtureName: "../searchers/eventbridge_event_buses_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "eventbridge eventbuses",
+		fixtureName: "../searchers/eventbridge_event_buses_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "eventbridge eventbuses ",
+		fixtureName: "../searchers/eventbridge_event_buses_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "kinesis",
+		fixtureName: "../searchers/kinesis_streams_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "kinesis ",
+		fixtureName: "../searchers/kinesis_streams_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "kinesis datastreams",
+		fixtureName: "../searchers/kinesis_streams_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "kinesis datastreams ",
+		fixtureName: "../searchers/kinesis_streams_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "codebuild",
+		fixtureName: "../searchers/codebuild_projects_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "codebuild ",
+		fixtureName: "../searchers/codebuild_projects_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "codebuild projects",
+		fixtureName: "../searchers/codebuild_projects_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "codebuild projects ",
+		fixtureName: "../searchers/codebuild_projects_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "glue",
+		fixtureName: "../searchers/glue_jobs_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "glue ",
+		fixtureName: "../searchers/glue_jobs_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "glue jobs",
+		fixtureName: "../searchers/glue_jobs_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "glue jobs ",
+		fixtureName: "../searchers/glue_jobs_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "redshift",
+		fixtureName: "../searchers/redshift_clusters_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "redshift ",
+		fixtureName: "../searchers/redshift_clusters_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "redshift clusters",
+		fixtureName: "../searchers/redshift_clusters_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "redshift clusters ",
+		fixtureName: "../searchers/redshift_clusters_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "cloudtrail",
+		fixtureName: "../searchers/cloudtrail_trails_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "cloudtrail ",
+		fixtureName: "../searchers/cloudtrail_trails_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "cloudtrail trails",
+		fixtureName: "../searchers/cloudtrail_trails_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "cloudtrail trails ",
+		fixtureName: "../searchers/cloudtrail_trails_test", // reuse test fixture from this other test
+	},
+	{
+		query: "cloud,watch",
+	},
+	{
+		query:       "cloudwatch loggroups beanstalk,error",
+		fixtureName: "../searchers/cloudwatch_log_groups_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "cloudwatch loggroups beanstalk,",
+		fixtureName: "../searchers/cloudwatch_log_groups_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "cloudwatch loggroups ,",
+		fixtureName: "../searchers/cloudwatch_log_groups_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "cognito",
+		fixtureName: "../searchers/cognito_user_pools_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "cognito ",
+		fixtureName: "../searchers/cognito_user_pools_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "cognito userpools",
+		fixtureName: "../searchers/cognito_user_pools_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "cognito userpools ",
+		fixtureName: "../searchers/cognito_user_pools_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "cognito identitypools",
+		fixtureName: "../searchers/cognito_identity_pools_test", // reuse test fixture from this other test
+	},
+	{
+		query:       "cognito identitypools ",
+		fixtureName: "../searchers/cognito_identity_pools_test", // reuse test fixture from this other test
+	},
 }
 
 func testWorkflow(t *testing.T, tc testCase, forceFetch, snapshot bool) []*aw.Item {

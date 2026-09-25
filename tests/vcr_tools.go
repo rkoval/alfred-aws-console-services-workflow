@@ -183,6 +183,9 @@ var expandedSecurityGroupIdRegex *regexp.Regexp = regexp.MustCompile(`securitygr
 var volumeIdRegex *regexp.Regexp = regexp.MustCompile(`vol-[a-zA-Z0-9]{8,}`)
 var attachmentIdRegex *regexp.Regexp = regexp.MustCompile(`eni-attach-[a-zA-Z0-9]{8,}`)
 var reservationIdRegex *regexp.Regexp = regexp.MustCompile(`r-[a-zA-Z0-9]{8,}`)
+var snapshotIdRegex *regexp.Regexp = regexp.MustCompile(`snap-[a-zA-Z0-9]{8,}`)
+var fileSystemIdRegex *regexp.Regexp = regexp.MustCompile(`fs-[a-zA-Z0-9]{8,}`)
+var keyPairIdRegex *regexp.Regexp = regexp.MustCompile(`key-[a-zA-Z0-9]{8,}`)
 
 var accountIdInArn *regexp.Regexp = regexp.MustCompile(`:[0-9]{10,}:`)
 var longNumberInXmlTag *regexp.Regexp = regexp.MustCompile(`>[0-9]{8,}<`) // we're going to assume that any numeric xml values are identifications of some sort, so just sanitize it
@@ -232,6 +235,9 @@ func sanitizeBody(body string) string {
 	body = volumeIdRegex.ReplaceAllString(body, "vol-aaaaaaaaaa")
 	body = attachmentIdRegex.ReplaceAllString(body, "eni-attach-aaaaaaaaaa")
 	body = reservationIdRegex.ReplaceAllString(body, "r-aaaaaaaaaa")
+	body = snapshotIdRegex.ReplaceAllString(body, "snap-aaaaaaaaaa")
+	body = fileSystemIdRegex.ReplaceAllString(body, "fs-aaaaaaaaaa")
+	body = keyPairIdRegex.ReplaceAllString(body, "key-aaaaaaaaaa")
 
 	body = accountIdInArn.ReplaceAllString(body, ":0000000000:")
 	body = longNumberInXmlTag.ReplaceAllString(body, ">00000000<")
@@ -308,6 +314,213 @@ func sanitizeBody(body string) string {
 	return body
 }
 
+// Interactions get recorded against whatever region the person doing the
+// recording has configured, but they are always replayed with the region in
+// tests/test_aws_config_file. Rewriting the region as the cassette is saved
+// lets a fixture be recorded from any region and still match on replay.
+const replayRegion = "us-west-2"
+
+var awsRegionRegex *regexp.Regexp = regexp.MustCompile(`\b(af|ap|ca|eu|il|me|mx|sa|us)-(gov-)?(north|south|east|west|central|northeast|northwest|southeast|southwest)-[0-9]\b`)
+
+func normalizeRegion(s string) string {
+	return awsRegionRegex.ReplaceAllString(s, replayRegion)
+}
+
+// The JSON protocol services carry resource names in plain fields that the
+// XML-oriented sanitizers above never see. Rather than enumerate every field
+// of every service, any field whose name ends in one of these is treated as
+// identifying.
+var sensitiveFieldSuffixes = []string{
+	"arn",
+	"arns",
+	"description",
+	"name",
+	"names",
+	"token",
+	"uri",
+	"uris",
+	"url",
+	"urls",
+}
+
+// fields that carry identifying values but are not named after them
+var extraSensitiveFields = map[string]bool{
+	"apiendpoint":             true,
+	"apiid":                   true,
+	"bucket":                  true,
+	"clusters":                true,
+	"comment":                 true,
+	"exclusivestarttablename": true,
+	"families":                true,
+	"id":                      true,
+	"keyfingerprint":          true,
+	"originpath":              true,
+	"prefix":                  true,
+	"keyid":                   true,
+	"registryid":              true,
+	"targetkeyid":             true,
+	"value":                   true,
+}
+
+func isSensitiveField(key string) bool {
+	lower := strings.ToLower(key)
+	if extraSensitiveFields[lower] {
+		return true
+	}
+	for _, suffix := range sensitiveFieldSuffixes {
+		if strings.HasSuffix(lower, suffix) {
+			return true
+		}
+	}
+	return false
+}
+
+var resourceNameWordRegex *regexp.Regexp = regexp.MustCompile(`[A-Za-z0-9]+`)
+
+// sanitizeResourceName replaces the identifying words of a resource name with
+// filler while keeping its shape — slashes, dashes, arn and url prefixes — so
+// that fixtures still exercise the url escaping each searcher does.
+func sanitizeResourceName(name string) string {
+	prefix := ""
+	rest := name
+	if strings.HasPrefix(name, "arn:") {
+		if parts := strings.SplitN(name, ":", 6); len(parts) == 6 {
+			prefix = strings.Join(parts[:5], ":") + ":"
+			rest = parts[5]
+		}
+	} else if strings.HasPrefix(name, "https://") {
+		if i := strings.Index(name[len("https://"):], "/"); i >= 0 {
+			prefix = name[:len("https://")+i+1]
+			rest = name[len("https://")+i+1:]
+		}
+	}
+
+	return prefix + sanitizeWordsOutsideEntities(rest)
+}
+
+// XML character entities have to survive intact — turning `&quot;` into
+// `&aaaa;` leaves a body that no longer parses
+var xmlEntityRegex *regexp.Regexp = regexp.MustCompile(`&(?:[a-zA-Z]+|#[0-9]+);`)
+
+func sanitizeWordsOutsideEntities(s string) string {
+	entities := xmlEntityRegex.FindAllString(s, -1)
+	parts := xmlEntityRegex.Split(s, -1)
+
+	var builder strings.Builder
+	for i, part := range parts {
+		builder.WriteString(resourceNameWordRegex.ReplaceAllStringFunc(part, func(word string) string {
+			return strings.Repeat("a", len(word))
+		}))
+		if i < len(entities) {
+			builder.WriteString(entities[i])
+		}
+	}
+
+	return builder.String()
+}
+
+// array members inherit the key of the array they belong to, so that
+// "TableNames": ["orders"] is sanitized the same way a "TableName" would be
+func sanitizeJSONValue(key string, value interface{}) interface{} {
+	switch typed := value.(type) {
+	case map[string]interface{}:
+		for k, v := range typed {
+			typed[k] = sanitizeJSONValue(k, v)
+		}
+		return typed
+	case []interface{}:
+		for i, v := range typed {
+			typed[i] = sanitizeJSONValue(key, v)
+		}
+		return typed
+	case string:
+		// an ARN identifies a resource whatever its field is called, e.g. a Cognito Lambda trigger
+		if isSensitiveField(key) || strings.HasPrefix(typed, "arn:") {
+			return sanitizeResourceName(typed)
+		}
+		return typed
+	}
+	return value
+}
+
+// The XML protocol services carry the same values in element text. A leaf
+// element's text cannot contain "<", so the closing tag needs no backreference
+// (which RE2 could not express anyway).
+var xmlLeafElementRegex *regexp.Regexp = regexp.MustCompile(`<([A-Za-z][A-Za-z0-9]*)>([^<]*)</[A-Za-z][A-Za-z0-9]*>`)
+
+// a paginated request echoes the token it was given, so the token in a
+// response body has to stay byte for byte what the next request carries
+var xmlPaginationTags = map[string]bool{
+	"marker":     true,
+	"nextmarker": true,
+	"nexttoken":  true,
+}
+
+// policy documents are url encoded json that can name external accounts and
+// identity providers, and nothing in this workflow reads them
+var xmlTagsToBlank = map[string]string{
+	"assumerolepolicydocument": "%7B%7D",
+	"policydocument":           "%7B%7D",
+}
+
+func sanitizeXMLTags(body string) string {
+	return xmlLeafElementRegex.ReplaceAllStringFunc(body, func(match string) string {
+		submatches := xmlLeafElementRegex.FindStringSubmatch(match)
+		if len(submatches) < 3 {
+			return match
+		}
+		tag, text := submatches[1], submatches[2]
+
+		if xmlPaginationTags[strings.ToLower(tag)] {
+			// these already get consistent treatment above and in the request
+			// query params, and rewriting them here would break replay
+			return match
+		}
+		if blanked, ok := xmlTagsToBlank[strings.ToLower(tag)]; ok {
+			return fmt.Sprintf("<%s>%s</%s>", tag, blanked, tag)
+		}
+		if !isSensitiveField(tag) {
+			return match
+		}
+		return fmt.Sprintf("<%s>%s</%s>", tag, sanitizeResourceName(text), tag)
+	})
+}
+
+// EC2 hangs resource names off a tag set rather than a dedicated element, so
+// the values inside one are sanitized while tags elsewhere are left alone
+var ec2TagSetRegex *regexp.Regexp = regexp.MustCompile(`(?is)<(tagSet|tagSpecificationSet)>(.*?)</(?:tagSet|tagSpecificationSet)>`)
+var ec2TagValueRegex *regexp.Regexp = regexp.MustCompile(`(?is)<value>(.*?)</value>`)
+
+func sanitizeEC2TagSets(body string) string {
+	return ec2TagSetRegex.ReplaceAllStringFunc(body, func(tagSet string) string {
+		return ec2TagValueRegex.ReplaceAllStringFunc(tagSet, func(match string) string {
+			submatches := ec2TagValueRegex.FindStringSubmatch(match)
+			if len(submatches) < 2 {
+				return match
+			}
+			return fmt.Sprintf("<value>%s</value>", sanitizeResourceName(submatches[1]))
+		})
+	})
+}
+
+func sanitizeJSONBody(body string) string {
+	if !json.Valid([]byte(body)) {
+		return body
+	}
+
+	var parsed interface{}
+	if err := json.Unmarshal([]byte(body), &parsed); err != nil {
+		return body
+	}
+
+	sanitized, err := json.Marshal(sanitizeJSONValue("", parsed))
+	if err != nil {
+		return body
+	}
+
+	return string(sanitized)
+}
+
 func sanitizeAndFormatBodyHook(i *cassette.Interaction) error {
 	if i.WasReplayed() {
 		// don't reformat again if we are playing back
@@ -320,8 +533,12 @@ func sanitizeAndFormatBodyHook(i *cassette.Interaction) error {
 	}
 	i.Request.ContentLength = 0
 
-	i.Request.Body = sanitizeBody(i.Request.Body)
-	i.Response.Body = sanitizeBody(i.Response.Body)
+	i.Request.URL = normalizeRegion(i.Request.URL)
+	i.Request.Host = normalizeRegion(i.Request.Host)
+	i.Request.RequestURI = normalizeRegion(i.Request.RequestURI)
+
+	i.Request.Body = sanitizeJSONBody(sanitizeEC2TagSets(sanitizeXMLTags(sanitizeBody(normalizeRegion(i.Request.Body)))))
+	i.Response.Body = sanitizeJSONBody(sanitizeEC2TagSets(sanitizeXMLTags(sanitizeBody(normalizeRegion(i.Response.Body)))))
 
 	if err := prettyFormatInteraction(i); err != nil {
 		return err

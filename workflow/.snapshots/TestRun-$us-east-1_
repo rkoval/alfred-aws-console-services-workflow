@@ -1153,7 +1153,7 @@
   }),
   (*aw.Item)({
     title: (string) (len=7) "cognito",
-    subtitle: (*string)((len=54) "Cognito – User Identity and App Data Synchronization"),
+    subtitle: (*string)((len=59) "🗂 Cognito – User Identity and App Data Synchronization"),
     match: (*string)((len=15) "cognito Cognito"),
     uid: (*string)((len=7) "cognito"),
     autocomplete: (*string)((len=19) "$us-east-1 cognito "),
@@ -4069,7 +4069,7 @@
   }),
   (*aw.Item)({
     title: (string) (len=14) "secretsmanager",
-    subtitle: (*string)((len=90) "Secrets Manager – Easily rotate, manage, and retrieve secrets throughout their lifecycle"),
+    subtitle: (*string)((len=95) "🗂 Secrets Manager – Easily rotate, manage, and retrieve secrets throughout their lifecycle"),
     match: (*string)((len=30) "secretsmanager Secrets Manager"),
     uid: (*string)((len=14) "secretsmanager"),
     autocomplete: (*string)((len=26) "$us-east-1 secretsmanager "),

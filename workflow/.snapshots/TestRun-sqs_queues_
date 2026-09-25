@@ -1,0 +1,4358 @@
+([]*aw.Item) (len=121) {
+  (*aw.Item)({
+    title: (string) (len=43) "aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=92) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=55) "sqs queues aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=180) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=50) "aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=99) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=62) "sqs queues aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=187) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=50) "aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa",
+    subtitle: (*string)((len=99) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=62) "sqs queues aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=187) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=46) "aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=95) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=58) "sqs queues aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=183) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=36) "aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=85) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=48) "sqs queues aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=173) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaa-aaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=29) "aaaaaaaaa-aaa-aaaaaaaaaaaaaaa",
+    subtitle: (*string)((len=78) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaa-aaaaaaaaaaaaaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=41) "sqs queues aaaaaaaaa-aaa-aaaaaaaaaaaaaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=166) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaa-aaaaaaaaaaaaaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=33) "aaaaaaaaa-aaa-aaaaaaaaaaaaaaa-aaa",
+    subtitle: (*string)((len=82) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaa-aaaaaaaaaaaaaaa-aaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=45) "sqs queues aaaaaaaaa-aaa-aaaaaaaaaaaaaaa-aaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=170) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaa-aaaaaaaaaaaaaaa-aaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=35) "aaaaaaaaa-aaa-aaaaaaaaaaaa-aaa.aaaa",
+    subtitle: (*string)((len=84) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaa-aaaaaaaaaaaa-aaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=47) "sqs queues aaaaaaaaa-aaa-aaaaaaaaaaaa-aaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=172) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaa-aaaaaaaaaaaa-aaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=31) "aaaaaaaaa-aaa-aaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=80) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaa-aaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=43) "sqs queues aaaaaaaaa-aaa-aaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=168) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaa-aaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=39) "aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=88) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=51) "sqs queues aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=176) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=36) "aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=85) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=48) "sqs queues aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=173) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaa-aaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=38) "aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=87) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=50) "sqs queues aaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=175) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaa-aaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=47) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=96) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=59) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=184) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=54) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=103) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=66) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=191) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=54) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa",
+    subtitle: (*string)((len=103) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=66) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=191) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=50) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=99) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=62) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=187) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=40) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=89) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=52) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=177) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=33) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa",
+    subtitle: (*string)((len=82) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=45) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=170) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=37) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa",
+    subtitle: (*string)((len=86) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=49) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=174) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=39) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa",
+    subtitle: (*string)((len=88) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=51) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=176) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=35) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=84) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=47) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=172) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=43) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=92) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=55) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=180) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=40) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=89) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=52) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=177) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=42) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=91) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=54) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=179) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=47) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=96) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=59) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=184) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=54) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=103) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=66) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=191) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=54) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa",
+    subtitle: (*string)((len=103) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=66) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=191) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=50) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=99) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=62) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=187) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=40) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=89) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=52) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=177) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=33) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa",
+    subtitle: (*string)((len=82) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=45) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=170) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=37) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa",
+    subtitle: (*string)((len=86) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=49) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=174) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=39) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa",
+    subtitle: (*string)((len=88) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=51) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=176) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=35) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=84) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=47) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=172) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=43) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=92) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=55) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=180) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=40) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=89) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=52) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=177) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=42) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=91) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=54) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=179) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=53) "aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=102) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=65) "sqs queues aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=190) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=60) "aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=109) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=72) "sqs queues aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=197) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=60) "aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa",
+    subtitle: (*string)((len=109) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=72) "sqs queues aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=197) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=56) "aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=105) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=68) "sqs queues aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=193) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=46) "aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=95) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=58) "sqs queues aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=183) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=39) "aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaa",
+    subtitle: (*string)((len=88) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=51) "sqs queues aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=176) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=43) "aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaa-aaa",
+    subtitle: (*string)((len=92) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaa-aaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=55) "sqs queues aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaa-aaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=180) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaa-aaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=45) "aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaa-aaa.aaaa",
+    subtitle: (*string)((len=94) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaa-aaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=57) "sqs queues aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaa-aaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=182) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaa-aaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=41) "aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=90) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=53) "sqs queues aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=178) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=49) "aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=98) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=61) "sqs queues aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=186) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=46) "aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=95) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=58) "sqs queues aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=183) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=48) "aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=97) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=60) "sqs queues aaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=185) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaaaaaaaa-aaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=47) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=96) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=59) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=184) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=54) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=103) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=66) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=191) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=54) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa",
+    subtitle: (*string)((len=103) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=66) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=191) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=50) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=99) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=62) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=187) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=40) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=89) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=52) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=177) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=33) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa",
+    subtitle: (*string)((len=82) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=45) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=170) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=37) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa",
+    subtitle: (*string)((len=86) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=49) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=174) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=39) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa",
+    subtitle: (*string)((len=88) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=51) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=176) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=35) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=84) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=47) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=172) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=43) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=92) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=55) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=180) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=40) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=89) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=52) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=177) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=42) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=91) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=54) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=179) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=47) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=96) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=59) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=184) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=54) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=103) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=66) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=191) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=54) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa",
+    subtitle: (*string)((len=103) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=66) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=191) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=50) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=99) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=62) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=187) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=40) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=89) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=52) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=177) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=33) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa",
+    subtitle: (*string)((len=82) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=45) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=170) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=37) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa",
+    subtitle: (*string)((len=86) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=49) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=174) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=39) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa",
+    subtitle: (*string)((len=88) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=51) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=176) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=35) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=84) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=47) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=172) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=43) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=92) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=55) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=180) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=40) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=89) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=52) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=177) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=42) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=91) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=54) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=179) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=47) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=96) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=59) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=184) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=54) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=103) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=66) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=191) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=54) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa",
+    subtitle: (*string)((len=103) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=66) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=191) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=50) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=99) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=62) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=187) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=40) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=89) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=52) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=177) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=33) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa",
+    subtitle: (*string)((len=82) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=45) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=170) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=37) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa",
+    subtitle: (*string)((len=86) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=49) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=174) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=39) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa",
+    subtitle: (*string)((len=88) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=51) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=176) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=35) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=84) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=47) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=172) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=43) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=92) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=55) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=180) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=40) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=89) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=52) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=177) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=42) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=91) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=54) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=179) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=47) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=96) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=59) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=184) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=54) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=103) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=66) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=191) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=54) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa",
+    subtitle: (*string)((len=103) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=66) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=191) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=50) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=99) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=62) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=187) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=40) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=89) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=52) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=177) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=33) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa",
+    subtitle: (*string)((len=82) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=45) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=170) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=37) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa",
+    subtitle: (*string)((len=86) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=49) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=174) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=39) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa",
+    subtitle: (*string)((len=88) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=51) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=176) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=35) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=84) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=47) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=172) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=43) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=92) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=55) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=180) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=40) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=89) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=52) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=177) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=42) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=91) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=54) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=179) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=47) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=96) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=59) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=184) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=54) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=103) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=66) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=191) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=54) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa",
+    subtitle: (*string)((len=103) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=66) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=191) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=50) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=99) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=62) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=187) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=40) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=89) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=52) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=177) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=33) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa",
+    subtitle: (*string)((len=82) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=45) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=170) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=37) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa",
+    subtitle: (*string)((len=86) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=49) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=174) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaa-aaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=39) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa",
+    subtitle: (*string)((len=88) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=51) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=176) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaa-aaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=35) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=84) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=47) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=172) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=43) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=92) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=55) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=180) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=40) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=89) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=52) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=177) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=42) "aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=91) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=54) "sqs queues aaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=179) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=44) "aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=93) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=56) "sqs queues aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=181) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=51) "aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=100) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=63) "sqs queues aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=188) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=51) "aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa",
+    subtitle: (*string)((len=100) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=63) "sqs queues aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=188) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa-aaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=47) "aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=96) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=59) "sqs queues aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=184) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=37) "aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=86) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=49) "sqs queues aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=174) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=36) "aaaaaaaaa-aaaa-aaaaaaaaaaaa-aaa.aaaa",
+    subtitle: (*string)((len=85) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaaa-aaaaaaaaaaaa-aaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=48) "sqs queues aaaaaaaaa-aaaa-aaaaaaaaaaaa-aaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=173) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaaa-aaaaaaaaaaaa-aaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=32) "aaaaaaaaa-aaaa-aaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=81) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaaa-aaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=44) "sqs queues aaaaaaaaa-aaaa-aaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=169) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaaa-aaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=40) "aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=89) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=52) "sqs queues aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=177) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=37) "aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=86) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=49) "sqs queues aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=174) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=39) "aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=88) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=51) "sqs queues aaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=176) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaa-aaaa-aaaaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=22) "aaaaaa-aaaa-aaaaa.aaaa",
+    subtitle: (*string)((len=71) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaa-aaaa-aaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=34) "sqs queues aaaaaa-aaaa-aaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=159) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaa-aaaa-aaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=31) "aaaaaaaaaa-aaaa-aaaaaaaaaaaaaaa",
+    subtitle: (*string)((len=80) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaaaaaa-aaaa-aaaaaaaaaaaaaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=43) "sqs queues aaaaaaaaaa-aaaa-aaaaaaaaaaaaaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=168) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaaaaaa-aaaa-aaaaaaaaaaaaaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=33) "aaaaaa-aaa-aaaaaaaaaaaaaaaaa.aaaa",
+    subtitle: (*string)((len=82) "https://sqs.us-west-2.amazonaws.com/aaaaaaaaaaaa/aaaaaa-aaa-aaaaaaaaaaaaaaaaa.aaaa"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=45) "sqs queues aaaaaa-aaa-aaaaaaaaaaaaaaaaa.aaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=170) "https://us-west-2.console.aws.amazon.com/sqs/v2/home?region=us-west-2#/queues/https%3A%2F%2Fsqs.us-west-2.amazonaws.com%2Faaaaaaaaaaaa%2Faaaaaa-aaa-aaaaaaaaaaaaaaaaa.aaaa"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/sqs.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  })
+}

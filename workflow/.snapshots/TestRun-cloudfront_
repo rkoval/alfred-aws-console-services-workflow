@@ -1,7 +1,7 @@
 ([]*aw.Item) (len=12) {
   (*aw.Item)({
     title: (string) (len=24) "cloudfront distributions",
-    subtitle: (*string)((len=28) "CloudFront – Distributions"),
+    subtitle: (*string)((len=39) "🔎⭐️ CloudFront – Distributions"),
     match: (*string)((len=27) "distributions Distributions"),
     uid: (*string)((len=13) "distributions"),
     autocomplete: (*string)((len=25) "cloudfront distributions "),

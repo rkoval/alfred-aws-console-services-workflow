@@ -1,0 +1,74 @@
+([]*aw.Item) (len=2) {
+  (*aw.Item)({
+    title: (string) (len=7) "aaaaaaa",
+    subtitle: (*string)((len=105) "aaaaaaaaaaaa.aaa.aaa.aa-aaaa-a.aaaaaaaaa.aaa/aaaaaaa – mutable – Created Wed Nov 10 13:34:12 UTC 2021"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=32) "ecr privaterepositories aaaaaaa "),
+    arg: ([]string) (len=1) {
+      (string) (len=103) "https://us-west-2.console.aws.amazon.com/ecr/repositories/private/aaaaaaaaaaaa/aaaaaaa?region=us-west-2"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/ecr.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  }),
+  (*aw.Item)({
+    title: (string) (len=53) "aaa-aaaaaaaaa-aaaaaaaaa-aaaaaa-aaaaaaaaaaaa-aa-aaaa-a",
+    subtitle: (*string)((len=153) "aaaaaaaaaaaa.aaa.aaa.aa-aaaa-a.aaaaaaaaa.aaa/aaa-aaaaaaaaa-aaaaaaaaa-aaaaaa-aaaaaaaaaaaa-aa-aaaa-a – immutable – Created Fri Feb  5 12:21:35 UTC 2021"),
+    match: (*string)(<nil>),
+    uid: (*string)(<nil>),
+    autocomplete: (*string)((len=78) "ecr privaterepositories aaa-aaaaaaaaa-aaaaaaaaa-aaaaaa-aaaaaaaaaaaa-aa-aaaa-a "),
+    arg: ([]string) (len=1) {
+      (string) (len=149) "https://us-west-2.console.aws.amazon.com/ecr/repositories/private/aaaaaaaaaaaa/aaa-aaaaaaaaa-aaaaaaaaa-aaaaaa-aaaaaaaaaaaa-aa-aaaa-a?region=us-west-2"
+    },
+    valid: (bool) true,
+    file: (bool) false,
+    copytext: (*string)(<nil>),
+    largetype: (*string)(<nil>),
+    ql: (*string)(<nil>),
+    vars: (map[string]string) (len=1) {
+      (string) (len=6) "action": (string) (len=8) "open-url"
+    },
+    mods: (map[string]*aw.Modifier) (len=1) {
+      (string) (len=3) "cmd": (*aw.Modifier)({
+        Key: (string) (len=3) "cmd",
+        arg: ([]string) <nil>,
+        subtitle: (*string)((len=21) "Copy URL to clipboard"),
+        valid: (bool) false,
+        icon: (*aw.Icon)(<nil>),
+        vars: (map[string]string) (len=1) {
+          (string) (len=6) "action": (string) (len=17) "copy-to-clipboard"
+        }
+      })
+    },
+    actions: (map[string][]string) <nil>,
+    icon: (*aw.Icon)({
+      Value: (string) (len=14) "images/ecr.png",
+      Type: (aw.IconType) ""
+    }),
+    noUID: (bool) false
+  })
+}
